@@ -1,0 +1,15 @@
+# Backend-specific ignores
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyc
+.env
+.env.*
+*.sqlite3
+productivity_agent.db
+*.log
+
+# Editor
+.vscode/
+*.swp
